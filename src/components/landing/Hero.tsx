@@ -21,7 +21,7 @@ export function Hero() {
         <Button href="/modules/1">Start with module 1 →</Button>
       </div>
 
-      <ProgressCard completed={3} total={9}></ProgressCard>
+      <ProgressCard completed={0} total={9}></ProgressCard>
     </section>
   );
 }
