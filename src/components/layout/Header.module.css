@@ -1,0 +1,22 @@
+.header { border-bottom: 1px solid var(--border); }
+
+.inner {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo { font: 600 24px var(--font-heading); }
+.logo span { color: var(--accent); }
+
+.nav {
+  display: flex;
+  gap: 30px;
+  font: 14px var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+.signIn { color: var(--accent); }
