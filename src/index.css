@@ -10,6 +10,7 @@
   --font-heading: 'Fraunces', serif;
   --font-body: 'Instrument Sans', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
+  --success: #1f6b43;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
