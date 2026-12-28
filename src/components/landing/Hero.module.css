@@ -1,6 +1,10 @@
-.hero{
-    padding-top: 70px;
-    padding-bottom: 70px;
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 48px;
+  padding-top: 40px;
+  padding-bottom: 40px;
 }
 
 .eyebrow {
