@@ -17,17 +17,17 @@
 }
 
 .description {
-  max-width: 700px;
-  font-size: 21px;
+  max-width: 580px;
+  font-size: 18px;
   line-height: 1.7;
   color: var(--muted);
   margin-bottom: 40px;
 }
 
 .title {
-  max-width: 650px;
+  max-width: 520px;
   font-family: var(--font-heading);
-  font-size: 76px;
+  font-size: 60px;
   font-weight: 600;
   line-height: 1.1;
   margin-bottom: 24px;

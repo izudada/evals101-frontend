@@ -1,7 +1,12 @@
-.button{
-    background-color: var(--accent);
-    color: #fff;
-    padding: 15px;
-    display: inline-block;
-    border-radius: 6px;
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 24px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 19px;
+  font-weight: 500;
+  box-shadow: 0 10px 20px rgba(194, 42, 35, 0.25);
 }

@@ -1,0 +1,13 @@
+.section {
+  margin-top: 70px;
+}
+
+.heading {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}

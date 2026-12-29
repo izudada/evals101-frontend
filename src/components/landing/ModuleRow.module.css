@@ -1,0 +1,38 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+  padding: 24px 15px;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.1s ease;
+}
+
+.row:hover {
+  background: #fffdf8;
+}
+
+.row:hover .title {
+  color: var(--accent);
+}
+
+.meta {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  margin-bottom: 8px;
+  transition: color 0.1s ease;
+}
+
+.summary {
+  font-size: 16px;
+  color: var(--muted);
+}
